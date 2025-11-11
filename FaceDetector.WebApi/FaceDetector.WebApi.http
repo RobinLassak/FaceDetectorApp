@@ -1,0 +1,6 @@
+@FaceDetector.WebApi_HostAddress = http://localhost:5069
+
+GET {{FaceDetector.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
